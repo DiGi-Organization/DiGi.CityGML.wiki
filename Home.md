@@ -2,6 +2,8 @@
 
 A parser and structural model extractor for the CityGML format, permitting the import of city-scale 3D semantic information into engineering models and geometry calculations.
 
+* **Target Frameworks:** `net8.0-windows`, `netstandard2.0`
+
 ### 🔗 Dependencies
 *   [DiGi.Core](https://github.com/ZiolkowskiJakub/DiGi.Core/wiki)
 *   [DiGi.Geometry](https://github.com/ZiolkowskiJakub/DiGi.Geometry/wiki)
